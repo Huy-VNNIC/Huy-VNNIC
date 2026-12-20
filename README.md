@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=e1713d2e4aa2"><img src="profile/cards/stats-light.svg?v=e1713d2e4aa2" width="47%" alt="Commits 215, PRs 1, Issues 0, Stars 76, Repos 15"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=9929c71e4cd2"><img src="profile/cards/stats-light.svg?v=9929c71e4cd2" width="47%" alt="Commits 216, PRs 1, Issues 0, Stars 76, Repos 15"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=4a57f33dceaf"><img src="profile/cards/languages-light.svg?v=4a57f33dceaf" width="47%" alt="Jupyter Notebook 38%, Python 31%, TeX 11%, JavaScript 9%, HTML 5%, Other 6%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=befd2b822564"><img src="profile/cards/streak-light.svg?v=befd2b822564" width="100%" alt="7994 contributions 2025-12-21 – 2026-12-20, 30 days · current 2026-11-21 – 2026-12-20, 314 days · longest 2025-12-27 – 2026-11-05"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=6b030035fc93"><img src="profile/cards/streak-light.svg?v=6b030035fc93" width="100%" alt="7995 contributions 2025-12-21 – 2026-12-20, 30 days · current 2026-11-21 – 2026-12-20, 314 days · longest 2025-12-27 – 2026-11-05"></picture>
 </p>
 
 <p align="center">
