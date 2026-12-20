@@ -1,0 +1,76 @@
+{
+  "name": "Nguyen Huy",
+  "short": "HUY",
+  "username": "Huy-VNNIC",
+  "photo": "portrait.svg",
+  "role": "Software development & data analysis",
+  "location": "Seoul, South Korea",
+  "about": [
+    [
+      "Add benchmarks for software effort estimation",
+      "Apr 2026"
+    ],
+    [
+      "Build a TOPIK vocabulary app",
+      "Jan 2026"
+    ],
+    [
+      "Explore URL detection at IoT gateways",
+      "Oct 2025"
+    ],
+    [
+      "Join GitHub",
+      "Jul 2024"
+    ]
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "Java",
+    "Python",
+    "OpenCV",
+    "Jupyter",
+    "HTML5"
+  ],
+  "projects": [
+    [
+      "Edge-AI-URL-Detection",
+      "https://github.com/Huy-VNNIC/Edge-AI-URL-Detection",
+      "Detect malicious URLs at IoT gateways using traffic, DNS and SSL signals.",
+      "Python",
+      "Edge AI",
+      "DNS"
+    ],
+    [
+      "korean-topik-learning-app",
+      "https://github.com/Huy-VNNIC/korean-topik-learning-app",
+      "Practice Korean vocabulary with flashcards, audio and handwriting exercises.",
+      "TypeScript",
+      "PWA",
+      "TOPIK"
+    ],
+    [
+      "Code-Complexity-Analyzer",
+      "https://github.com/Huy-VNNIC/Code-Complexity-Analyzer",
+      "Map control flow and spot complex code with McCabe’s metric.",
+      "JavaScript",
+      "Graphs",
+      "AI"
+    ],
+    [
+      "realtime-fall-detection",
+      "https://github.com/Huy-VNNIC/realtime-fall-detection",
+      "Detect falls on webcam and send alerts to an iOS app.",
+      "Python",
+      "OpenCV",
+      "WebSocket"
+    ]
+  ],
+  "links": {
+    "Instagram": "",
+    "GitHub": "https://github.com/Huy-VNNIC",
+    "LinkedIn": "",
+    "Email": ""
+  }
+}

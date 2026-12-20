@@ -1,0 +1,17 @@
+{
+  "name": "huy",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "node profile/render.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "14.15.0",
+    "subset-font": "2.4.0"
+  }
+}
