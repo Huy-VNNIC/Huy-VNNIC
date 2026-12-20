@@ -53,12 +53,12 @@ for(const dark of [false,true]){
  const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
 <style>
 @font-face{font-family:JB;src:url(data:font/woff2;base64,${fonts.get(chars)})}text{font-family:JB,monospace}g{transform-box:fill-box;transform-origin:center}
-@keyframes pop{0%,100%{opacity:0;transform:scale(.3)}3%,85%{opacity:1;transform:none}89%{opacity:0}}
-@keyframes flip{0%,100%{opacity:0;transform:rotateY(90deg)}4%,85%{opacity:1;transform:none}90%{opacity:0}}
-@keyframes drop{0%,100%{opacity:0;transform:translateY(-24px)}3%,85%{opacity:1;transform:none}89%{opacity:0}}
-@keyframes glow{0%,100%{opacity:0}3%,85%{opacity:1}7%{filter:brightness(1.8)}12%{filter:none}90%{opacity:0}}
+@keyframes pop{0%,100%{opacity:0;transform:scale(.3)}3%,40%,52%,85%{opacity:1;transform:none}46%{opacity:.75;transform:scale(.85)}89%{opacity:0}}
+@keyframes flip{0%,100%{opacity:0;transform:rotateY(90deg)}4%,40%,52%,85%{opacity:1;transform:none}46%{opacity:.8;transform:scale(.92)}90%{opacity:0}}
+@keyframes drop{0%,100%{opacity:0;transform:translateY(-24px)}3%,40%,52%,85%{opacity:1;transform:none}46%{transform:translateY(-5px)}89%{opacity:0}}
+@keyframes glow{0%,100%{opacity:0}3%,85%{opacity:1}7%{filter:brightness(1.8)}12%,40%,55%{filter:none}47%{filter:brightness(1.5)}90%{opacity:0}}
 @keyframes draw{0%,100%{transform:scaleY(0)}14%,87%{transform:none}}
-@media(prefers-reduced-motion:reduce){g{animation:none!important}}
+${c.animationMode==='always'?'':c.animationMode==='off'?'g{animation:none!important}':'@media(prefers-reduced-motion:reduce){g{animation:none!important}}'}
 </style><rect x="1" y="1" width="${w-2}" height="${h-2}" rx="22" stroke="${line}" stroke-width="2" fill="${bg}"/>${body}</svg>`
  fs.writeFileSync('cards/'+id+'-'+theme+'.svg',svg)
  body=chars=''
@@ -162,8 +162,8 @@ for(const dark of [false,true]){
 function markup(theme){
  let out=''
  cards.forEach(({id,w,alt,url},i)=>{
- const src='profile/cards/'+id+'-',width=w===1280?100:w===630?47:23
- const pic=`<picture>${theme?'':'<source media="(prefers-color-scheme: dark)" srcset="'+src+'dark.svg">'}<img src="${src}${theme||'light'}.svg" width="${width}%" alt="${esc(alt)}"></picture>`
+ const src='profile/cards/'+id+'-',version=createHash('sha256').update(fs.readFileSync('../'+src+'light.svg')).update(fs.readFileSync('../'+src+'dark.svg')).digest('hex').slice(0,12),width=w===1280?100:w===630?47:23
+ const pic=`<picture>${theme?'':'<source media="(prefers-color-scheme: dark)" srcset="'+src+'dark.svg?v='+version+'">'}<img src="${src}${theme||'light'}.svg?v=${version}" width="${width}%" alt="${esc(alt)}"></picture>`
  if(cards[i-1]?.w!==w||w===1280||id==='project-2')out+='<p align="center">\n'
  out+=(url?'<a href="'+esc(url)+'">'+pic+'</a>':pic)+'\n'
  if(cards[i+1]?.w!==w||w===1280||id==='project-1')out+='</p>\n\n'
