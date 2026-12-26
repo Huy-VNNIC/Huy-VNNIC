@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=dbe4330de631"><img src="profile/cards/streak-light.svg?v=dbe4330de631" width="100%" alt="8064 contributions 2025-12-21 – 2026-12-25, 35 days · current 2026-11-21 – 2026-12-25, 314 days · longest 2025-12-27 – 2026-11-05"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=1cd94f68abc2"><img src="profile/cards/streak-light.svg?v=1cd94f68abc2" width="100%" alt="8078 contributions 2025-12-21 – 2026-12-26, 36 days · current 2026-11-21 – 2026-12-26, 314 days · longest 2025-12-27 – 2026-11-05"></picture>
 </p>
 
 <p align="center">
